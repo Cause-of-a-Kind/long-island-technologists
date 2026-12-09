@@ -20,7 +20,7 @@ title: "Long Island Technologists"
     </p>
 
     <div class="hero-buttons">
-        <a href="https://www.eventbrite.com/e/long-island-technologists-meetup-tickets-2003723375555" target="_blank" rel="noopener noreferrer" class="cta-button">
+        <a href="https://www.eventbrite.com/e/long-island-technologists-meetup-tickets-2006312690265" target="_blank" rel="noopener noreferrer" class="cta-button">
             Join Next Meetup
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
@@ -67,52 +67,77 @@ title: "Long Island Technologists"
         <h2 class="section-title">Next Meetup</h2>
     </div>
 
-    <div class="event-card event-card-grid">
-        <!-- Date Card -->
-        <div class="event-date">
-            <span class="event-date-month">Dec</span>
-            <span class="event-date-day">3</span>
-            <span class="event-date-year">2026</span>
-        </div>
+    <div class="event-card event-card-with-poster">
+        <a href="https://www.eventbrite.com/e/long-island-technologists-meetup-tickets-2006312690265" target="_blank" rel="noopener noreferrer" class="event-poster">
+            <img src="{{ '/images/events/2027-01-21-show-and-tell.jpg' | relative_url }}" width="1080" height="1440" alt="Poster for Show and Tell: Open Mic Night for Tech, the Long Island Technologists live meetup on January 21, 2027 at Flux Coffee in Farmingdale.">
+        </a>
 
-        <!-- Details -->
-        <div class="event-details">
-            <h3>Long Island Technologists Meetup</h3>
-
-            <div class="event-info">
-                <div class="detail-item">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="10"></circle>
-                        <polyline points="12 6 12 12 16 14"></polyline>
-                    </svg>
-                    <span>7:00 PM EST</span>
-                </div>
-                <div class="detail-item">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                        <circle cx="12" cy="10" r="3"></circle>
-                    </svg>
-                    <span>Flux Coffee, Farmingdale</span>
-                </div>
-                <div class="detail-item">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-                        <line x1="16" y1="2" x2="16" y2="6"></line>
-                        <line x1="8" y1="2" x2="8" y2="6"></line>
-                        <line x1="3" y1="10" x2="21" y2="10"></line>
-                    </svg>
-                    <span>Thursday Evening</span>
-                </div>
+        <div class="event-card-grid">
+            <!-- Date Card -->
+            <div class="event-date">
+                <span class="event-date-month">Jan</span>
+                <span class="event-date-day">21</span>
+                <span class="event-date-year">2027</span>
             </div>
 
-            <a href="https://www.eventbrite.com/e/long-island-technologists-meetup-tickets-2003723375555" target="_blank" rel="noopener noreferrer" class="cta-button">
-                RSVP on Eventbrite
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                    <polyline points="15 3 21 3 21 9"></polyline>
-                    <line x1="10" y1="14" x2="21" y2="3"></line>
-                </svg>
-            </a>
+            <!-- Details -->
+            <div class="event-details">
+                <h3>Show and Tell: Open Mic Night for Tech</h3>
+                <p class="event-kicker">LIT Live Meetup</p>
+
+                <div class="event-info">
+                    <div class="detail-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                        <span>7 to 9 PM ET</span>
+                    </div>
+                    <div class="detail-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <span>Flux Coffee, 211 Main St, Farmingdale, NY 11735</span>
+                    </div>
+                    <div class="detail-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                        <span>Thursday, January 21, 2027</span>
+                    </div>
+                    <div class="detail-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+                            <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                        </svg>
+                        <span>Free</span>
+                    </div>
+                </div>
+
+                <p class="event-summary">An evening of learning, laughs and networking. The Long Island Technologists meetup is for all those with a love of tech. All are welcome.</p>
+
+                <div class="event-partners">
+                    <p class="event-partners-label">Sponsors and partners</p>
+                    <ul class="event-partners-list">
+                        <li>Cause of a Kind</li>
+                        <li>Strictly From Nowhere</li>
+                        <li>Flux Coffee</li>
+                    </ul>
+                </div>
+
+                <a href="https://www.eventbrite.com/e/long-island-technologists-meetup-tickets-2006312690265" target="_blank" rel="noopener noreferrer" class="cta-button">
+                    Get Tickets
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                </a>
+            </div>
         </div>
     </div>
 </section>
@@ -190,6 +215,14 @@ title: "Long Island Technologists"
     </div>
 
     <div class="presentation-list">
+        <div class="presentation-item presentation-item-static">
+            <span class="presentation-date">Dec 2026</span>
+            <div class="presentation-content">
+                <div class="presentation-title">Community Show and Tell</div>
+                <div class="presentation-speaker">The LIT Community</div>
+            </div>
+        </div>
+
         <div class="presentation-item presentation-item-static">
             <span class="presentation-date">Oct 2026</span>
             <div class="presentation-content">
